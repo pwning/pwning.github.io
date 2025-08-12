@@ -10,6 +10,6 @@ Capture The Flag (CTF) is a computer security wargame, where each participating 
 
 ## PPP
 
-Plaid Parliament of Pwning is a CTF team from Carnegie Mellon University formed in 2009. Comprised of undergrads, graduate students, and alumni, the PPP competes internationally in many of top security competitions. As well as competing, PPP also hosts our own competition, a challenging and fun competition called [PlaidCTF](http://plaidctf.com).
+Plaid Parliament of Pwning is a CTF team from Carnegie Mellon University formed in 2009. Comprising undergrads, graduate students, and alumni, the PPP competes internationally in many of top security competitions. As well as competing, PPP also hosts our own competition, a challenging and fun competition called [PlaidCTF](http://plaidctf.com).
 
 {% include social_links.html %}
